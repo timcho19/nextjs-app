@@ -1,11 +1,6 @@
 {
   "topics": [
     {
-      "id": "1",
-      "title": "html 수정2",
-      "message": "html is... 수정2"
-    },
-    {
       "id": "2",
       "title": "css",
       "message": "css is..."
